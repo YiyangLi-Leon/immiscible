@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Keyframe Animation Typography System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="display:flex; justify-content:center; align-items:center; min-height:100vh; background:#000;">
+    <div id="info-panel"></div>
+    
+    <!-- Animation Control Panel -->
+    <div id="animation-panel">
+        <div class="control-group">
+            <button id="set-keyframe">Set Keyframe</button>
+            <button id="clear-keyframes">Clear Keyframes</button>
+        </div>
+        <div class="control-group">
+            <button id="play-animation">Play Animation</button>
+            <button id="pause-animation">Pause</button>
+            <button id="stop-animation">Stop</button>
+        </div>
+        <div class="control-group">
+            <button id="export-animation">Export Animation</button>
+            <button id="toggle-image-area">Hide Image</button>
+        </div>
+        <div class="control-group">
+            <label for="duration-slider">Duration:</label>
+            <input type="range" id="duration-slider" min="5000" max="30000" step="1000" value="10000">
+            <span id="duration-value">10s</span>
+        </div>
+        <div class="control-group">
+            <label for="tracking-slider">Letter Spacing:</label>
+            <input type="range" id="tracking-slider" min="-0.3" max="0.3" step="0.01" value="-0.05" style="width:100px;">
+            <input type="number" id="tracking-input" min="-0.3" max="0.3" step="0.01" value="-0.05" style="width:60px;">
+            <span>em</span>
+        </div>
+        <div class="control-group">
+            <label for="lineheight-slider">Line Height:</label>
+            <input type="range" id="lineheight-slider" min="0.7" max="2.0" step="0.01" value="1.0" style="width:100px;">
+            <input type="number" id="lineheight-input" min="0.7" max="2.0" step="0.01" value="1.0" style="width:60px;">
+        </div>
+        <div class="control-group">
+            <label for="easing-select">Easing:</label>
+            <select id="easing-select">
+                <option value="linear">Linear</option>
+                <option value="easeInOut">Ease In Out</option>
+                <option value="easeIn">Ease In</option>
+                <option value="easeOut">Ease Out</option>
+                <option value="bounce">Bounce</option>
+                <option value="elastic">Elastic</option>
+            </select>
+        </div>
+        <div class="control-group">
+            <label for="canvas-width">Canvas Width:</label>
+            <input type="number" id="canvas-width" min="200" step="1" value="635">
+            <span>px</span>
+        </div>
+        <div class="control-group">
+            <label for="canvas-height">Canvas Height:</label>
+            <input type="number" id="canvas-height" min="200" step="1" value="898">
+            <span>px</span>
+        </div>
+        <div class="keyframe-info">
+            <div>Keyframe 1: <span id="keyframe1-info">Not Set</span></div>
+            <div>Keyframe 2: <span id="keyframe2-info">Not Set</span></div>
+            <div>Keyframe 3: <span id="keyframe3-info">Not Set</span></div>
+            <div>Keyframe 4: <span id="keyframe4-info">Not Set</span></div>
+        </div>
+    </div>
+    
+    <div id="canvas">
+        <div id="image-container"></div>
+        <div id="text-box"></div>
+        <div id="resizer"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
